@@ -13,6 +13,11 @@
           ],
           "samples": [
             "dime {query}",
+            "di me {query}",
+            "di {query}",
+            "oye {query}",
+            "puedes {query}",
+            "sabes {query}",
             "pregunta {query}",
             "pregúntale {query}",
             "quiero preguntar {query}",

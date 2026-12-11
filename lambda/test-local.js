@@ -42,11 +42,11 @@ async function runTests() {
   // 2. loadConfig con placeholder devuelve apiKey vacía
   const cfg = loadConfig();
   assert.strictEqual(cfg.apiKey, '', 'El placeholder debe tratarse como apiKey vacía');
-  assert.strictEqual(cfg.model, 'gemini-2.5-flash');
+  assert.strictEqual(cfg.model, 'gemini-3.5-flash-lite');
 
   // 3. askGemini sin apiKey lanza MISSING_GEMINI_API_KEY
   await assert.rejects(
-    () => askGemini('hola', [], { config: { apiKey: '', model: 'gemini-2.5-flash' } }),
+    () => askGemini('hola', [], { config: { apiKey: '', model: 'gemini-3.5-flash-lite' } }),
     (err) => err.code === 'MISSING_GEMINI_API_KEY'
   );
 
@@ -62,11 +62,11 @@ async function runTests() {
   };
 
   const result = await askGemini('por qué el cielo es azul', [], {
-    config: { apiKey: 'fake-key', model: 'gemini-2.5-flash' },
+    config: { apiKey: 'fake-key', model: 'gemini-3.5-flash-lite' },
     ai: mockAi,
   });
 
-  assert.strictEqual(capturedParams.model, 'gemini-2.5-flash');
+  assert.strictEqual(capturedParams.model, 'gemini-3.5-flash-lite');
   assert.strictEqual(capturedParams.contents.length, 1);
   assert.strictEqual(result.reply, 'El cielo es azul por la dispersión de Rayleigh.');
   assert.strictEqual(result.updatedHistory.length, 2);

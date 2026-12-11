@@ -3,7 +3,7 @@ const { GoogleGenAI } = require('@google/genai');
 const fs = require('fs');
 const path = require('path');
 
-const DEFAULT_MODEL = 'gemini-2.5-flash';
+const DEFAULT_MODEL = 'gemini-3.5-flash-lite';
 const API_KEY_PLACEHOLDER = 'PEGA_TU_API_KEY_AQUI';
 const MAX_HISTORY_MESSAGES = 12; // 6 turnos (usuario + modelo)
 const GEMINI_TIMEOUT_MS = 6500; // Alexa corta a los 8000ms
@@ -86,7 +86,6 @@ async function askGemini(query, history = [], deps = {}) {
       config: {
         systemInstruction: SYSTEM_INSTRUCTION,
         maxOutputTokens: 350,
-        thinkingConfig: { thinkingBudget: 0 },
         abortSignal: controller.signal,
       },
     });
