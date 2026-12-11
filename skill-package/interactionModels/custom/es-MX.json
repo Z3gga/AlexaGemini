@@ -1,0 +1,85 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "mi gemini",
+      "intents": [
+        {
+          "name": "AskGeminiIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "dime {query}",
+            "pregunta {query}",
+            "pregúntale {query}",
+            "quiero preguntar {query}",
+            "quiero saber {query}",
+            "explícame {query}",
+            "explica {query}",
+            "cuéntame {query}",
+            "háblame de {query}",
+            "habla sobre {query}",
+            "ayúdame con {query}",
+            "busca {query}",
+            "qué es {query}",
+            "qué son {query}",
+            "qué significa {query}",
+            "qué pasa con {query}",
+            "qué opinas de {query}",
+            "quién es {query}",
+            "quién fue {query}",
+            "cómo {query}",
+            "por qué {query}",
+            "cuál es {query}",
+            "cuáles son {query}",
+            "cuándo {query}",
+            "dónde {query}",
+            "cuánto {query}",
+            "cuántos {query}",
+            "traduce {query}",
+            "resume {query}",
+            "hazme {query}",
+            "crea {query}",
+            "dame {query}"
+          ]
+        },
+        {
+          "name": "ClearHistoryIntent",
+          "slots": [],
+          "samples": [
+            "nueva conversación",
+            "empecemos de nuevo",
+            "olvida todo",
+            "borra la memoria",
+            "reinicia la conversación",
+            "limpia el historial"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    }
+  }
+}

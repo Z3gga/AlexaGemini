@@ -1,0 +1,13 @@
+{
+  "name": "alexa-gemini-skill-vercel",
+  "version": "1.0.0",
+  "description": "Endpoint HTTPS en Vercel para la Skill de Alexa conectada a Gemini",
+  "scripts": {
+    "test": "node lambda/test-local.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.39.0"
+  }
+}

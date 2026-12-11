@@ -1,0 +1,14 @@
+{
+  "name": "alexa-gemini-skill",
+  "version": "1.0.0",
+  "description": "Alexa-Hosted Skill en Node.js conectada directamente a la API de Gemini",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-local.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.39.0"
+  }
+}
